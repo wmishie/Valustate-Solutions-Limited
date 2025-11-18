@@ -36,7 +36,7 @@ export function Header() {
             <div className="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
               <span className="text-primary-foreground font-bold text-sm">V</span>
             </div>
-            <span className="font-bold text-3xl text-primary">Valustate Solutions Ltd</span>
+            <span className="font-bold text-3xl text-primary">Ibiza Valuers and Realtors Limited</span>
           </div>
 
           {/* Desktop Navigation */}

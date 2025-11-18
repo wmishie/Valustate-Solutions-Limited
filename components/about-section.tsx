@@ -35,10 +35,10 @@ export function AboutSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div>
             <h2 className="text-3xl md:text-4xl font-bold mb-6 text-balance">
-              About <span className="text-primary">Valustate Solutions Ltd</span>
+              About <span className="text-primary">Ibiza Valuers and Realtors Limited</span>
             </h2>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed text-pretty">
-              Located at the prestigious 6th floor of View Park Towers in Nairobi, Valustate Solutions Ltd is your
+              Located at the prestigious 6th floor of View Park Towers in Nairobi, Ibiza Valuers and Realtors Limited is your
               trusted partner in property valuations and real estate access. We connect discerning clients with premium
               investment opportunities across Kenya.
             </p>
@@ -69,6 +69,11 @@ export function AboutSection() {
                 <div className="w-2 h-2 bg-primary rounded-full"></div>
                 <span className="text-foreground">Market and Feasibility researchers</span>
               </div>
+              </div>
+              <div className="flex items-center space-x-3">
+                <div className="w-2 h-2 bg-primary rounded-full"></div>
+                <span className="text-foreground">Conveyancy</span>
+              </div>
             </div>
           </div>
 
@@ -87,7 +92,6 @@ export function AboutSection() {
             ))}
           </div>
         </div>
-      </div>
     </section>
   )
 }

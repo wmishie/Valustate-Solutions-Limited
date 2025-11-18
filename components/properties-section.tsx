@@ -3,10 +3,30 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
+// @ts-ignore: missing type declarations for 'lucide-react'
 import { MapPin, Square, Eye, Building2, Phone, Bed, Bath, X, Home, MapIcon } from "lucide-react"
 import { useState } from "react"
 
-const properties = [
+type Property = {
+  id: number
+  title: string
+  location: string
+  price: string
+  area: string
+  type: string
+  status: string
+  description: string
+  images: string[]
+  features: string[]
+  rentPrice?: string
+  bedrooms?: number
+  bathrooms?: number
+  groundFloor?: string[]
+  upstairs?: string[]
+  video?: string
+}
+
+const properties: Property[] = [
   {
     id: 1,
     title: "Prime Development Plot - Infinity Area",
@@ -25,6 +45,7 @@ const properties = [
       "Good road access",
       "Utilities available",
     ],
+    video: undefined,
   },
   {
     id: 2,
@@ -44,6 +65,7 @@ const properties = [
       "Excellent for residential development",
       "Established infrastructure",
     ],
+    video: undefined,
   },
   {
     id: 3,
@@ -93,6 +115,7 @@ const properties = [
       "4 ensuite bedrooms with balconies",
       "2 additional study rooms",
     ],
+    video: undefined,
   },
   {
     id: 4,
@@ -120,6 +143,7 @@ const properties = [
       "Red tile roofing",
       "Established neighborhood",
     ],
+    video: undefined,
   },
   {
     id: 5,
@@ -145,6 +169,7 @@ const properties = [
       "Strategic investment location",
       "High appreciation potential",
     ],
+    video: undefined,
   },
   {
     id: 6,
@@ -184,6 +209,7 @@ const properties = [
       "Formal dining room",
       "Classic interior design",
     ],
+    video: undefined,
   },
   {
     id: 7,
@@ -198,8 +224,8 @@ const properties = [
       "/images/stalled-house-thika-main.jpg",
       "/images/stalled-house-thika-construction.jpg",
       "/images/stalled-house-thika-basement.jpg",
-      "/images/stalled-house-thika-exterior.jpg",
-      "/images/stalled-house-thika-structure.jpg",
+     
+      
     ],
     features: [
       "Half acre land parcel",
@@ -219,6 +245,7 @@ const properties = [
       "Investment potential",
       "Completion financing available",
     ],
+    video: undefined,
   },
 ]
 

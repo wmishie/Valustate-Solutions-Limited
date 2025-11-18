@@ -112,7 +112,7 @@ export function Footer() {
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-accent" />
-                <span className="text-background/80">info@valustate_solutions</span>
+                <span className="text-background/80">ibizavaluers@gmail.com </span>
               </div>
               <div className="flex items-start space-x-3">
                 <MapPin className="w-5 h-5 text-accent mt-1" />
